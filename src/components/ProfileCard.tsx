@@ -54,7 +54,7 @@ const ProfileCard = ({ username, githubAvatar, discordUrl, githubUrl, quote }: P
           </svg>
         </a>
         <a 
-          href="https://www.roblox.com/users/7980743477/profile"
+          href="https://www.roblox.com/users/10168827977/profile"
           target="_blank"
           rel="noopener noreferrer"
           className="w-6 h-6 transition-all hover:scale-125"
@@ -65,7 +65,7 @@ const ProfileCard = ({ username, githubAvatar, discordUrl, githubUrl, quote }: P
           </svg>
         </a>
         <a 
-          href="https://open.spotify.com/user/3173ohxrllovycvqb76j3jhjshzu?si=5e7cfa37a6ba4c55"
+          href="https://open.spotify.com/user/31rkvrg76kye7zgeg6ffogxciwhq?si=f3350a08d3db4794"
           target="_blank"
           rel="noopener noreferrer"
           className="w-6 h-6 transition-all hover:scale-125"
@@ -76,7 +76,7 @@ const ProfileCard = ({ username, githubAvatar, discordUrl, githubUrl, quote }: P
           </svg>
         </a>
         <a 
-          href="https://x.com/wstriii"
+          href="https://x.com/rioomr"
           target="_blank"
           rel="noopener noreferrer"
           className="w-6 h-6 transition-all hover:scale-125"
