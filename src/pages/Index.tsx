@@ -27,9 +27,9 @@ const Index = () => {
       {hasEntered && (
         <div className="fixed inset-0 flex items-center justify-center z-10">
           <ProfileCard
-            username="Wisteria"
+            username="Rio"
             githubAvatar="/profile.png"
-            discordUrl="https://discord.com/users/1426753808968716338"
+            discordUrl="https://discord.com/users/1304085397906788393"
             githubUrl="https://github.com/wstrii"
             quote='"The pain you feel today will be the strength you will have tomorrow." - Ken Kaneki.'
           />
